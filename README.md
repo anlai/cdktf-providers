@@ -26,3 +26,12 @@ npm pack
 ```
 
 You should now see a tgz tarball in the folder.
+
+## Dev Environment
+
+A dockerfile is provided which can be used to setup an environment with all dependencies to run the compiler.
+
+There are scripts to help:
+- start.sh: build and start the docker image
+- stop.sh: stop the docker image
+- connect.sh: connect to the docker image shell
