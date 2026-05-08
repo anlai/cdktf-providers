@@ -1,0 +1,8 @@
+.DS_Store
+
+.gen
+node_modules
+
+*.js
+*.tgz
+*.d.ts

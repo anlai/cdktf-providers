@@ -4,9 +4,6 @@ services:
   terraform:
     container_name: cdktf
     build: ./
-    # env_file:
-    #   - ./secrets.env    
     volumes:
-      - ~/.ssh:/root/.ssh
       - ~/Documents/GitHub:/git
     command: tail -f /dev/null
